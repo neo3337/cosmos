@@ -1,4 +1,4 @@
-//....- cosmos.c a symbolic artificial intelligence by Arsene Denisov, a philosopher, GNU GPL license, yuga, myth of er, tao, trou de rev
+//....- cosmos.c a symbolic artificial intelligence by Arsene Denisov, a philosopher, GNU GPL license, Jesus, yuga, myth of er, tao, trou de rev
 
 #include <stdio.h>
 #include <stdlib.h>
